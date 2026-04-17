@@ -1,0 +1,131 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "color_palette": {
+    "light": {
+      "background": "#F9F8F6",
+      "surface": "#FFFFFF",
+      "primary": "#166534",
+      "primary_hover": "#14532D",
+      "secondary": "#E8F5E9",
+      "accent": "#9A3412",
+      "text_primary": "#1A2421",
+      "text_secondary": "#4B5563",
+      "border": "#E5E7EB",
+      "success": "#15803D",
+      "warning": "#B45309",
+      "error": "#DC2626"
+    },
+    "dark": {
+      "background": "#0F1612",
+      "surface": "#1A261E",
+      "primary": "#22C55E",
+      "primary_hover": "#4ADE80",
+      "secondary": "#064E3B",
+      "accent": "#F97316",
+      "text_primary": "#EAF3EE",
+      "text_secondary": "#9CA3AF",
+      "border": "#2D4033",
+      "success": "#22C55E",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Outfit, sans-serif",
+      "weights": [400, 600, 700],
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight",
+      "h3": "text-xl sm:text-2xl tracking-tight",
+      "h4": "text-lg sm:text-xl font-semibold"
+    },
+    "body": {
+      "font_family": "Noto Sans, sans-serif",
+      "weights": [400, 500, 600],
+      "base": "text-base leading-relaxed",
+      "small": "text-sm",
+      "micro": "text-xs tracking-wider uppercase"
+    },
+    "notes": "Noto Sans is required to support the 7 Indic languages (Hindi, Punjabi, Tamil, Telugu, Marathi, Bengali) + English seamlessly. No Inter."
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-16 md:py-24 lg:py-32",
+    "card_padding": "p-6 sm:p-8",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 lg:gap-8",
+    "grid_history": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "alignment": "Mobile-first layout. Content should heavily stack on mobile and expand on larger screens."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary_hover rounded-xl px-6 py-3 font-medium transition-all duration-200",
+      "secondary": "bg-secondary text-primary hover:bg-secondary/80 rounded-xl px-6 py-3 font-medium transition-all duration-200"
+    },
+    "cards": {
+      "base": "bg-surface rounded-3xl shadow-sm border border-border overflow-hidden",
+      "hover_effect": "hover:-translate-y-1 hover:shadow-md transition-all duration-300"
+    },
+    "forms": {
+      "input": "bg-transparent border border-border rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all",
+      "upload_area": "border-2 border-dashed border-primary/30 rounded-3xl p-8 sm:p-12 text-center hover:bg-primary/5 hover:border-primary transition-all cursor-pointer flex flex-col items-center justify-center gap-4 bg-surface"
+    },
+    "badges": {
+      "severity_high": "bg-error/10 text-error px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider",
+      "severity_medium": "bg-warning/10 text-warning px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider",
+      "severity_low": "bg-success/10 text-success px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider"
+    },
+    "navigation": {
+      "header": "sticky top-0 z-50 backdrop-blur-xl bg-background/80 border-b border-border/50"
+    }
+  },
+  "animations": {
+    "micro_interactions": "Framer Motion for button scales (whileHover={scale: 1.02}, whileTap={scale: 0.98})",
+    "page_transitions": "Fade and slight slide up (initial={opacity: 0, y: 20} animate={opacity: 1, y: 0})",
+    "staggered_lists": "Use Framer Motion staggerChildren for the history grid and diagnosis report sections"
+  },
+  "media": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://static.prod-images.emergentagent.com/jobs/b703d9d9-7f77-42fe-bf3a-d0f997e2a8ce/images/6af0fa82cc90fbf13ddb6e0fddc74bef5ba59bc2eee65b4cd0441bab14c713ec.png",
+        "description": "Lush green agricultural crop fields at golden hour"
+      },
+      {
+        "category": "dark_mode_texture",
+        "url": "https://static.prod-images.emergentagent.com/jobs/b703d9d9-7f77-42fe-bf3a-d0f997e2a8ce/images/98d7209e4dea47a54e8332ae6a207e96dc1171e96780b591a7033ed28b362d3c.png",
+        "description": "Abstract modern organic texture, deep forest green and moss colors"
+      },
+      {
+        "category": "disease_example_1",
+        "url": "https://images.unsplash.com/photo-1692481060581-98c224124f12?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxwbGFudCUyMGRpc2Vhc2V8ZW58MHx8fHwxNzc2NDE5MzQ3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "A close up of a leaf with brown spots (Plant disease example)"
+      },
+      {
+        "category": "healthy_leaf_example",
+        "url": "https://images.pexels.com/photos/5555320/pexels-photo-5555320.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Intricate close-up of a vibrant green leaf"
+      },
+      {
+        "category": "farmer_hero_accent",
+        "url": "https://images.unsplash.com/photo-1495539406979-bf61750d38ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxmYXJtZXIlMjBpbiUyMGZpZWxkfGVufDB8fHx8MTc3NjQxOTM0OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Man on grass field looking at sky (Farmer/Agricultural context)"
+      }
+    ],
+    "icons": "Use lucide-react for standard UI icons. Use large, thin-stroke icons for feature sections."
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets minimum 4.5:1 ratio against background. Critical for farmers outdoors in sunlight.",
+    "testing": "All interactive elements MUST have data-testid attribute in kebab-case (e.g., data-testid='upload-image-button').",
+    "focus": "focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none on all buttons and inputs."
+  },
+  "instructions_to_main_agent": [
+    "Build a mobile-first UI with HTML + Tailwind for the landing page. Avoid complex Shadcn wrappers for simple landing sections to allow organic, asymmetrical bento grids.",
+    "Use Shadcn UI primarily for the application logic parts: Dropdowns (Language selector), Dialogs, Buttons, Tabs (if needed in report), and Input.",
+    "The diagnosis report card must be highly structured. Use a Bento grid to display the data (Crop Name, Disease, Treatment, etc.).",
+    "Ensure dark mode works seamlessly by using CSS variables in Tailwind or explicit dark classes (e.g., dark:bg-[#0F1612]).",
+    "Do NOT use 'Inter' for headings. Stick to 'Outfit' for English headings and 'Noto Sans' for body and multilingual text.",
+    "The app targets farmers (mobile-first), ensure touch targets (buttons, upload area) are large (min 48px height) and texts are highly readable outdoors (high contrast)."
+  ]
+}
