@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 AgriAid — AI Powered Plant Disease Detection
 
 **AgriAid** is an AI-powered web application that helps farmers and agricultural enthusiasts **detect plant diseases from leaf images** and receive **detailed diagnosis reports with treatment and prevention recommendations**.
@@ -179,3 +180,7 @@ https://github.com/Abhay-Pratap-SINGH28
 ## 📜 License
 
 This project is open-source and available under the MIT License.
+=======
+# agriaid-ai
+AI Powered Plant Disease Detection System using Image Analysis
+>>>>>>> 1f873094c0a8a2e8307b9da1300a2cc4a63656d9
